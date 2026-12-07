@@ -9,7 +9,7 @@
 ![Version](https://img.shields.io/github/v/release/AKR-Corp/AKR-UltimateCrosshair?label=version&include_prereleases&color=orange)
 ![Platform](https://img.shields.io/badge/plateforme-Windows-blue)
 ![Licence](https://img.shields.io/badge/licence-propriétaire-red)
-[![Site officiel](https://img.shields.io/badge/site-corp.akra13.fr-6e40c9)](https://corp.akra13.fr/softs/UltimateCrosshair/fr/)
+[![Site officiel](https://img.shields.io/badge/site-corp.akra13.fr-6e40c9)](https://corp.akra13.fr/produits/ultimate-crosshair/)
 
 </div>
 
@@ -41,7 +41,7 @@ Une version **Premium** débloque des fonctionnalités avancées supplémentaire
 👉 **[Télécharger AKR Ultimate Crosshair](https://dl.akra13.fr/AKRUltimateCrosshair)**
 
 Retrouvez toutes les informations, captures d'écran et le détail des fonctionnalités sur la page officielle du logiciel :
-**[corp.akra13.fr/softs/UltimateCrosshair](https://corp.akra13.fr/softs/UltimateCrosshair/fr/)**
+**[corp.akra13.fr/produits/ultimate-crosshair/](https://corp.akra13.fr/produits/ultimate-crosshair/)**
 
 ## ℹ️ À propos d'AKR Corp
 
