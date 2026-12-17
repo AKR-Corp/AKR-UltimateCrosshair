@@ -4,10 +4,10 @@
 
 # AKR Ultimate Crosshair
 
-**Un viseur (crosshair) entièrement personnalisable pour améliorer votre précision en jeu.**
+**Un viseur (crosshair) entièrement personnalisable pour améliorer votre précision en jeu, sous Windows et sous Linux.**
 
-![Version](https://img.shields.io/github/v/release/AKR-Corp/AKR-UltimateCrosshair?label=version&include_prereleases&color=orange)
-![Platform](https://img.shields.io/badge/plateforme-Windows-blue)
+![Windows](https://img.shields.io/github/v/release/AKR-Corp/AKR-UltimateCrosshair?label=Windows&color=0078D4)
+![Linux](https://img.shields.io/github/v/release/AKR-Corp/AKR-UltimateCrosshair?filter=*-linux&label=Linux&logo=linux&logoColor=black&color=FCC624)
 ![Licence](https://img.shields.io/badge/licence-propriétaire-red)
 [![Site officiel](https://img.shields.io/badge/site-corp.akra13.fr-6e40c9)](https://corp.akra13.fr/produits/ultimate-crosshair/)
 
@@ -38,10 +38,83 @@ Une version **Premium** débloque des fonctionnalités avancées supplémentaire
 
 ## 📥 Téléchargement
 
-👉 **[Télécharger AKR Ultimate Crosshair](https://dl.akra13.fr/AKRUltimateCrosshair)**
+<div align="center">
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+<h3>🖥️ Windows</h3>
+<a href="https://dl.akra13.fr/AKRUltimateCrosshair">👉 <b>Télécharger le setup</b></a>
+<br><br>
+Windows 10 et 11
+</td>
+<td width="50%" align="center" valign="top">
+<h3>🐧 Linux</h3>
+<a href="https://dl.akra13.fr/UltimateCrosshairLinuxAppImage"><b>AppImage</b></a> ·
+<a href="https://dl.akra13.fr/UltimateCrosshairLinuxDeb"><b>deb</b></a> ·
+<a href="https://dl.akra13.fr/UltimateCrosshairLinuxRpm"><b>rpm</b></a>
+<br><br>
+x86_64, ou <a href="#-installer-sous-linux">en une commande</a>
+</td>
+</tr>
+</table>
+</div>
 
 Retrouvez toutes les informations, captures d'écran et le détail des fonctionnalités sur la page officielle du logiciel :
 **[corp.akra13.fr/produits/ultimate-crosshair/](https://corp.akra13.fr/produits/ultimate-crosshair/)**
+
+## 🐧 Installer sous Linux
+
+Cette commande choisit le format adapté à votre distribution et vérifie l'empreinte du fichier avant de l'installer :
+
+```bash
+curl -fsSL https://dl.akra13.fr/UltimateCrosshairLinux | bash
+```
+
+| Distribution | Format installé | Démarrage vérifié sur |
+|---|---|---|
+| Ubuntu, Debian et dérivées | `deb` | Ubuntu 22.04 et 24.04, Debian 13 |
+| Fedora et dérivées | `rpm` | Fedora 45 |
+| openSUSE | `rpm` | Tumbleweed |
+| Arch, SteamOS et autres | `AppImage` | Arch |
+
+<details>
+<summary><b>Installation manuelle</b></summary>
+
+```bash
+# Ubuntu, Debian
+sudo apt install ./AKR-Ultimate-Crosshair.deb
+
+# Fedora
+sudo dnf install ./AKR-Ultimate-Crosshair.rpm
+
+# AppImage
+chmod +x AKR-Ultimate-Crosshair.AppImage && ./AKR-Ultimate-Crosshair.AppImage
+```
+
+</details>
+
+<details>
+<summary><b>Désinstallation</b></summary>
+
+Depuis les **Paramètres** du logiciel, ou en ligne de commande :
+
+```bash
+sudo apt remove akr-ultimate-crosshair      # deb
+sudo dnf remove akr-ultimate-crosshair      # rpm, Fedora
+sudo zypper remove akr-ultimate-crosshair   # rpm, openSUSE
+```
+
+</details>
+
+<details>
+<summary><b>Bon à savoir</b></summary>
+
+- **Wayland :** le viseur s'affiche grâce à XWayland, présent par défaut sur les principaux bureaux. Si un raccourci ne répond pas, associez `akr-ultimate-crosshair --toggle` à une touche dans les réglages de votre bureau.
+- **Jeux en plein écran :** préférez le mode fenêtré sans bordure, pour que le viseur reste au premier plan.
+- **Compteur FPS et plein écran fenêtré :** jeux X11 et XWayland, donc Proton et Wine compris dans leur réglage habituel.
+- **Pas encore testés :** SteamOS et son Mode Jeu, KDE Plasma, cartes graphiques AMD, Intel et NVIDIA. La version ARM n'existe pas.
+
+</details>
 
 ## ℹ️ À propos d'AKR Corp
 
