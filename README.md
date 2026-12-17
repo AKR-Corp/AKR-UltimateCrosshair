@@ -72,7 +72,7 @@ curl -fsSL https://dl.akra13.fr/UltimateCrosshairLinux | bash
 
 | Distribution | Format installé | Démarrage vérifié sur |
 |---|---|---|
-| Ubuntu, Debian et dérivées | `deb` | Ubuntu 22.04 et 24.04, Debian 13 |
+| Ubuntu, Debian et dérivées | `deb` | Ubuntu 22.04 et 24.04, Debian 13 (KDE Plasma sous Wayland) |
 | Fedora et dérivées | `rpm` | Fedora 45 |
 | openSUSE | `rpm` | Tumbleweed |
 | Arch, SteamOS et autres | `AppImage` | Arch |
@@ -112,7 +112,8 @@ sudo zypper remove akr-ultimate-crosshair   # rpm, openSUSE
 - **Wayland :** le viseur s'affiche grâce à XWayland, présent par défaut sur les principaux bureaux. Si un raccourci ne répond pas, associez `akr-ultimate-crosshair --toggle` à une touche dans les réglages de votre bureau.
 - **Jeux en plein écran :** préférez le mode fenêtré sans bordure, pour que le viseur reste au premier plan.
 - **Compteur FPS et plein écran fenêtré :** jeux X11 et XWayland, donc Proton et Wine compris dans leur réglage habituel.
-- **Pas encore testés :** SteamOS et son Mode Jeu, KDE Plasma, cartes graphiques AMD, Intel et NVIDIA. La version ARM n'existe pas.
+- **Mode Jeu (Steam Deck, Bazzite) :** pris en charge depuis la 1.0.1, vérifié avec gamescope sur ordinateur, pas encore sur un vrai Steam Deck.
+- **Pas encore testés :** cartes graphiques AMD, Intel et NVIDIA. La version ARM n'existe pas.
 
 </details>
 
